@@ -1,0 +1,21 @@
+name: HeartSkyBlockCore
+version: '${project.version}'
+main: org.heartix.skyblockaddon.bootstrap.HeartSkyBlockCorePlugin
+api-version: '1.21'
+depend: [SkyblockAPI]
+softdepend: [Vault]
+authors: [Heartix]
+description: SkyBlock core/runtime для Paper поверх SkyblockAPI.
+commands:
+  is:
+    description: Главное меню острова и команды core
+    usage: /is [menu|create|home|upgrade|invite|accept|decline|kick|role|perm|leave|transfer|delete|help]
+    aliases: [island]
+  isadmin:
+    description: Админские инструменты SkyBlock Core
+    usage: /isadmin starter|border <radius>
+permissions:
+  heartskyblockcore.use:
+    default: true
+  heartskyblockcore.admin:
+    default: op

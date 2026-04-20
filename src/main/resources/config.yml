@@ -1,0 +1,30 @@
+addon:
+  key: heart_skyblock_core
+  display-name: "<gradient:#7cf7ff:#6c8cff>Heart SkyBlock Core</gradient>"
+
+worlds:
+  islands-world: "skyblock_islands"
+
+island:
+  recreate-cooldown-seconds: 300
+
+territory:
+  radii: [6, 9, 12, 16, 20, 24]
+  costs: [0, 500, 1500, 4000, 9000, 16000]
+
+onboarding:
+  first-hint-delay-ticks: 40
+  auto-open-create-menu: true
+
+sounds:
+  menu-open: BLOCK_AMETHYST_BLOCK_CHIME
+  click: UI_BUTTON_CLICK
+  success: ENTITY_PLAYER_LEVELUP
+  failure: BLOCK_NOTE_BLOCK_BASS
+  island-create: UI_TOAST_CHALLENGE_COMPLETE
+  home-teleport: ENTITY_ENDERMAN_TELEPORT
+
+particles:
+  island-create: TOTEM_OF_UNDYING
+  success: END_ROD
+  failure: SMOKE

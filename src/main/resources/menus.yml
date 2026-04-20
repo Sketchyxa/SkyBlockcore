@@ -1,0 +1,79 @@
+create:
+  title: "<gradient:#7cf7ff:#6c8cff>Создание острова</gradient>"
+  size: 27
+  filler:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+    lore: []
+    glow: false
+  buttons:
+    confirm:
+      slot: 11
+      material: GRASS_BLOCK
+      name: "<green><bold>Создать остров</bold></green>"
+      lore:
+        - "<gray>Запустить создание острова"
+        - "<dark_gray>После создания вы сразу попадёте домой"
+      glow: true
+      sound: UI_BUTTON_CLICK
+    cancel:
+      slot: 15
+      material: BARRIER
+      name: "<red><bold>Отмена</bold></red>"
+      lore:
+        - "<gray>Закрыть меню"
+      glow: false
+      sound: UI_BUTTON_CLICK
+
+main:
+  title: "<gradient:#7cf7ff:#6c8cff>Меню острова</gradient>"
+  size: 36
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    lore: []
+    glow: false
+  buttons:
+    home:
+      slot: 11
+      material: ENDER_PEARL
+      name: "<aqua><bold>Домой</bold></aqua>"
+      lore:
+        - "<gray>Телепортироваться на основной спавн острова"
+      glow: false
+      sound: UI_BUTTON_CLICK
+    territory:
+      slot: 13
+      material: GRASS_BLOCK
+      name: "<gold><bold>Прокачка острова</bold></gold>"
+      lore:
+        - "<gray>Расширить территорию острова"
+        - "<gray>за игровую валюту"
+      glow: true
+      sound: UI_BUTTON_CLICK
+    help:
+      slot: 15
+      material: BOOK
+      name: "<white><bold>Помощь</bold></white>"
+      lore:
+        - "<gray>Список полезных команд"
+      glow: false
+      sound: UI_BUTTON_CLICK
+
+territory:
+  title: "<gradient:#7cf7ff:#6c8cff>Прокачка острова</gradient>"
+  size: 27
+  back-slot: 22
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    lore: []
+    glow: false
+  back-item:
+    slot: 22
+    material: ARROW
+    name: "<gray><bold>Назад</bold></gray>"
+    lore:
+      - "<dark_gray>Вернуться в меню острова"
+    glow: false
+    sound: UI_BUTTON_CLICK

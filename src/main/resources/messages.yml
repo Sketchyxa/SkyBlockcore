@@ -1,0 +1,114 @@
+general:
+  prefix: "<gray>[<gradient:#7cf7ff:#6c8cff>SkyBlock</gradient>]</gray> "
+  platform-not-ready: "%prefix%<red>SkyBlock-платформа ещё не готова. Попробуйте через пару секунд."
+  player-only: "%prefix%<red>Эту команду может использовать только игрок."
+  no-island: "%prefix%<red>У вас пока нет острова."
+  no-permission: "%prefix%<red>У вас нет доступа к этому действию."
+  feature-disabled: "%prefix%<red>Эта функция недоступна в текущем рантайме SkyBlock."
+  economy-missing: "%prefix%<red>Экономика Vault не подключена."
+  back: "<gray>Назад"
+
+onboarding:
+  chat:
+    - "%prefix%<gradient:#7cf7ff:#6c8cff>Добро пожаловать в SkyBlock.</gradient>"
+    - "%prefix%<gray>Откройте меню <white>/is</white>, чтобы создать свой первый остров."
+  title: "<gradient:#7cf7ff:#6c8cff>Ваш остров ждёт</gradient>"
+  subtitle: "<gray>Используйте <white>/is</white> для старта"
+  actionbar: "<aqua>Создайте остров и начните развитие"
+
+help:
+  lines:
+    - "%prefix%<white>/is</white> <gray>- открыть главное меню"
+    - "%prefix%<white>/is create</white> <gray>- создать остров"
+    - "%prefix%<white>/is home</white> <gray>- телепорт на остров"
+    - "%prefix%<white>/is upgrade</white> <gray>- прокачка территории"
+    - "%prefix%<white>/is invite ник</white> <gray>- пригласить игрока"
+    - "%prefix%<white>/is accept ник</white> <gray>- принять приглашение"
+    - "%prefix%<white>/is decline ник</white> <gray>- отклонить приглашение"
+    - "%prefix%<white>/is kick ник</white> <gray>- выгнать игрока"
+    - "%prefix%<white>/is role ник роль</white> <gray>- изменить роль"
+    - "%prefix%<white>/is perm право роль режим</white> <gray>- настроить права острова"
+    - "%prefix%<white>/is leave</white> <gray>- покинуть остров"
+    - "%prefix%<white>/is transfer ник</white> <gray>- передать остров"
+    - "%prefix%<white>/is delete confirm</white> <gray>- удалить остров"
+    - "%prefix%<white>/is help</white> <gray>- список команд"
+    - "%prefix%<white>/isadmin starter</white> <gray>- редактировать стартовый сундук"
+    - "%prefix%<white>/isadmin border радиус</white> <gray>- расширить территорию острова"
+
+usage:
+  invite: "%prefix%<red>Использование: <white>/is invite ник</white>"
+  accept: "%prefix%<red>Использование: <white>/is accept ник</white>"
+  decline: "%prefix%<red>Использование: <white>/is decline ник</white>"
+  kick: "%prefix%<red>Использование: <white>/is kick ник</white>"
+  role: "%prefix%<red>Использование: <white>/is role ник visitor|member|admin</white>"
+  transfer: "%prefix%<red>Использование: <white>/is transfer ник</white>"
+  delete: "%prefix%<red>Использование: <white>/is delete confirm</white>"
+  perm: "%prefix%<red>Использование: <white>/is perm build|interact|container visitor|member|admin allow|deny|default</white>"
+  isadmin: "%prefix%<red>Использование: <white>/isadmin starter</white> <gray>или</gray> <white>/isadmin border радиус</white>"
+
+create:
+  already-has-island: "%prefix%<yellow>У вас уже есть остров."
+  cooldown: "%prefix%<red>Новый остров можно создать через <white>%seconds%</white><red> сек."
+  success-chat: "%prefix%<green>Остров успешно создан."
+  success-actionbar: "<green>Остров готов к развитию"
+  success-title: "<gradient:#7cf7ff:#6c8cff>Остров создан</gradient>"
+  success-subtitle: "<gray>Добро пожаловать домой"
+  island-broadcast: "<green>%player%</green><gray> создал новый остров."
+  unsupported: "%prefix%<red>Текущий рантайм не поддерживает создание островов через публичный API."
+  failed: "%prefix%<red>Не удалось создать остров. Статус: <white>%status%</white>"
+  home-failed: "%prefix%<yellow>Остров создан, но точка дома пока недоступна."
+
+home:
+  success-actionbar: "<aqua>Телепортация на остров..."
+  no-spawn: "%prefix%<red>Для острова ещё не задана точка дома."
+  failed: "%prefix%<red>Не удалось телепортировать вас на остров."
+
+territory:
+  purchased: "%prefix%<green>Территория острова расширена. Новый радиус: <white>%radius%</white><green>."
+  maxed: "%prefix%<yellow>Территория уже расширена до максимума."
+  insufficient-funds: "%prefix%<red>Недостаточно средств. Нужно: <white>%cost%</white>"
+  purchase-failed: "%prefix%<red>Не удалось расширить территорию острова."
+
+permissions:
+  updated: "%prefix%<green>Право <white>%permission%</white><green> для роли <white>%role%</white><green> установлено в режим <white>%state%</white><green>."
+  invalid-permission: "%prefix%<red>Неизвестное право: <white>%permission%</white><red>. Доступно: build, interact, container."
+  invalid-role: "%prefix%<red>Некорректная роль: <white>%role%</white><red>. Доступно: visitor, member, admin."
+  invalid-state: "%prefix%<red>Некорректный режим: <white>%state%</white><red>. Доступно: allow, deny, default."
+  update-failed: "%prefix%<red>Не удалось обновить право острова."
+
+admin:
+  radius-not-number: "%prefix%<red>Радиус должен быть числом."
+  radius-too-small: "%prefix%<red>Минимальный радиус границы: 4 блока."
+  border-failed: "%prefix%<red>Не удалось изменить размер территории."
+  border-success: "%prefix%<green>Радиус территории изменён на <white>%radius%</white><green> блоков."
+
+delete:
+  owner-only: "%prefix%<red>Удалить остров может только владелец."
+  success: "%prefix%<green>Остров удалён. Новый можно создать через <white>%seconds%</white><green> сек."
+  failed: "%prefix%<red>Не удалось удалить остров. Статус: <white>%status%</white>"
+
+members:
+  invite-success: "%prefix%<green>Приглашение отправлено игроку <white>%player%</white><green>."
+  invite-received: "%prefix%<aqua>Вы получили приглашение на остров от <white>%player%</white><aqua>. Используйте <white>/is accept %player%</white><aqua>."
+  accept-success: "%prefix%<green>Вы приняли приглашение от <white>%player%</white><green>."
+  decline-success: "%prefix%<yellow>Приглашение от <white>%player%</white><yellow> отклонено."
+  kick-success: "%prefix%<green>Игрок <white>%player%</white><green> удалён с острова."
+  leave-success: "%prefix%<yellow>Вы покинули остров."
+  transfer-success: "%prefix%<green>Владение островом передано игроку <white>%player%</white><green>."
+  role-success: "%prefix%<green>Роль игрока <white>%player%</white><green> обновлена: <white>%role%</white>"
+  player-not-found: "%prefix%<red>Игрок <white>%player%</white><red> не найден."
+  invite-not-found: "%prefix%<red>Приглашение от <white>%player%</white><red> не найдено."
+  invite-exists: "%prefix%<yellow>Игрок <white>%player%</white><yellow> уже приглашён."
+  already-member: "%prefix%<yellow>Игрок <white>%player%</white><yellow> уже состоит на острове."
+  not-member: "%prefix%<red>Игрок <white>%player%</white><red> не состоит на острове."
+  target-is-owner: "%prefix%<red>Нельзя выполнить это действие над владельцем острова."
+  actor-not-allowed: "%prefix%<red>У вас недостаточно прав для этого действия."
+  invalid-role: "%prefix%<red>Некорректная роль: <white>%role%</white><red>. Доступно: visitor, member, admin."
+  no-state-change: "%prefix%<red>Сейчас это действие выполнить нельзя."
+  failed: "%prefix%<red>Действие не выполнено. Статус: <white>%status%</white>"
+
+menu:
+  opened: "<gray>Меню острова открыто"
+
+economy:
+  insufficient-funds: "%prefix%<red>Недостаточно средств. Нужно: <white>%cost%</white>"
